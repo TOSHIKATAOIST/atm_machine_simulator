@@ -1,0 +1,31 @@
+{
+    "name": "Rahul",
+    "pin": 1234,
+    "balance": 10900.0,
+    "transactions": [
+        {
+            "type": "DEPOSIT",
+            "amount": 1000.0
+        },
+        {
+            "type": "WITHDRAW",
+            "amount": 3600
+        },
+        {
+            "type": "WITHDRAW",
+            "amount": 2100.0
+        },
+        {
+            "type": "DEPOSIT",
+            "amount": 3000.0
+        },
+        {
+            "type": "DEPOSIT",
+            "amount": 100.0
+        },
+        {
+            "type": "WITHDRAW",
+            "amount": 100.0
+        }
+    ]
+}
